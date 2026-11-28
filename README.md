@@ -48,12 +48,15 @@ npm run preview   # serve a pasta out/ em http://localhost:3000
 
 ### GitHub Pages (configurado neste projeto)
 
-O arquivo `.github/workflows/deploy.yml` publica o site automaticamente a cada envio para a branch `main` do repositório. Não é preciso rodar nada no computador: edite, envie (commit/push) e, em cerca de 1 a 2 minutos, o site atualizado está no ar.
+Site no ar: **https://dkantunes.github.io/jessica-marinho/**
 
-- Endereço padrão: `https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/`
-- Endereço, caminho, SEO e imagem de compartilhamento são ajustados sozinhos pelo processo de publicação.
-- **Domínio próprio:** nas configurações do repositório, em *Pages*, informe o domínio e siga as instruções de DNS do GitHub. A próxima publicação já usa o novo endereço.
-- Para acompanhar uma publicação, abra a aba *Actions* do repositório.
+O arquivo `.github/workflows/deploy.yml` publica o site automaticamente a cada envio para a branch `main`: ele gera o site estático e o coloca na branch `gh-pages`, que é a fonte do GitHub Pages. Não é preciso rodar nada no computador: edite, envie (commit/push) e, em cerca de 2 minutos, o site atualizado está no ar. Para acompanhar, abra a aba *Actions* do repositório.
+
+- Endereço, caminho, SEO e imagem de compartilhamento são ajustados sozinhos.
+- **Domínio próprio:**
+  1. Em *Settings → Secrets and variables → Actions → Variables*, crie a variável `CUSTOM_DOMAIN` com o domínio (ex.: `www.jessicamarinho.com.br`).
+  2. Em *Settings → Pages*, informe o mesmo domínio e configure o DNS conforme as instruções do GitHub.
+  3. Rode a publicação de novo (aba *Actions* → *Publicar no GitHub Pages* → *Run workflow*).
 
 ### Alternativas
 

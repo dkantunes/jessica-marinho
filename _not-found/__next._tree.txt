@@ -1,0 +1,4 @@
+:HL["/jessica-marinho/_next/static/chunks/0c2-xukhu6ptw.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"vnLKS_nWJmdh3MhTRXUQO","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

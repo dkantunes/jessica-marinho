@@ -1,0 +1,6 @@
+:HL["/jessica-marinho/_next/static/chunks/0c2-xukhu6ptw.css","style"]
+:HL["/jessica-marinho/_next/static/media/fraunces_latin_soft_italic-s.p.18n-ubao7qbx0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/jessica-marinho/_next/static/media/fraunces_latin_soft_normal-s.p.1_laogjfcybuv.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/jessica-marinho/_next/static/media/instrument_sans_latin_wght_normal-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"vnLKS_nWJmdh3MhTRXUQO","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

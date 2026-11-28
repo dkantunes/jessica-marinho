@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://dkantunes.github.io/jessica-marinho/sitemap.xml
